@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto MENA Academy | Marketing Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Orbitron:wght@400;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        :root { --gold: #D4AF37; --neon: #E100FF; --bg: #050505; }
+        * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+        
+        body { 
+            background: var(--bg);
+            background-image: radial-gradient(circle at top right, #1a0b2e 0%, #050505 100%);
+            font-family: 'Inter', sans-serif; 
+            color: white; 
+            line-height: 1.6;
+        }
+
+        .site-container { width: 100%; max-width: 500px; margin: 0 auto; background: #000; border: 1px solid #222; position: relative; padding-bottom: 90px; }
+
+        header { position: sticky; top: 0; background: rgba(10,10,10,0.95); backdrop-filter: blur(10px); padding: 20px; border-bottom: 2px solid var(--neon); z-index: 1000; text-align: center; }
+        .logo { font-family: 'Orbitron', sans-serif; font-weight: 900; color: var(--gold); font-size: 1.2rem; letter-spacing: 2px; }
+
+        section { min-height: 100vh; padding: 80px 20px; display: flex; flex-direction: column; justify-content: center; border-bottom: 1px solid #111; }
+        .section-title { font-family: 'Orbitron', sans-serif; color: var(--gold); font-size: 1.8rem; text-align: center; margin-bottom: 40px; font-weight: 900; }
+
+        /* Service Cards */
+        .card { background: rgba(255,255,255,0.03); border-left: 4px solid var(--neon); padding: 20px; margin-bottom: 15px; border-radius: 10px; }
+        .card i { color: var(--gold); margin-bottom: 10px; display: block; font-size: 1.5rem; }
+
+        /* Pricing Styles */
+        .pricing-box { background: rgba(255,255,255,0.03); border: 1px solid #333; padding: 15px; margin-bottom: 10px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; }
+        .price-val { color: var(--gold); font-weight: 900; font-size: 1.1rem; }
+
+        /* Monthly Partnership Card */
+        .monthly-card { 
+            background: linear-gradient(145deg, #1a0b2e, #050505); 
+            border: 2px solid var(--gold); border-radius: 25px; padding: 30px; 
+            margin-top: 25px; box-shadow: 0 0 30px rgba(212,175,55,0.15); 
+        }
+        .monthly-card h3 { color: var(--gold); text-align: center; margin-bottom: 15px; font-family: 'Orbitron', sans-serif; }
+        .feature-list { list-style: none; font-size: 0.85rem; }
+        .feature-list li { margin-bottom: 8px; display: flex; align-items: center; }
+        .feature-list li i { color: var(--neon); margin-right: 10px; }
+
+        /* Bottom Navigation */
+        .nav-bar { position: fixed; bottom: 0; width: 100%; max-width: 500px; background: #0a0a0a; display: flex; justify-content: space-around; padding: 15px 0; border-top: 2px solid var(--neon); z-index: 2000; }
+        .nav-link { text-decoration: none; color: #777; text-align: center; font-size: 0.75rem; font-weight: bold; flex: 1; }
+        .nav-link i { display: block; font-size: 1.2rem; margin-bottom: 4px; }
+        .nav-link:hover, .nav-link:focus { color: var(--gold); }
+
+        .btn-contact { background: linear-gradient(45deg, var(--neon), var(--gold)); color: white; text-decoration: none; padding: 18px; border-radius: 50px; display: block; text-align: center; font-weight: 900; margin-top: 25px; font-family: 'Orbitron', sans-serif; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<div class="site-container">
+    <header><div class="logo">CRYPTO MENA</div></header>
+
+    <section id="home">
+        <h2 class="section-title">Strategic Growth</h2>
+        <p style="text-align: center; color: #aaa; font-size: 1rem;">We are your gateway to the Arab crypto market. Reach over 57k active investors in the MENA region with precision and trust.</p>
+        <div style="text-align: center; margin-top: 50px; color: var(--neon);"><i class="fa-solid fa-angles-down fa-bounce" style="font-size: 2rem;"></i></div>
+    </section>
+
+    <section id="services">
+        <h2 class="section-title">Our Expertise</h2>
+        <div class="card">
+            <i class="fa-solid fa-bullhorn"></i>
+            <h3>Targeted Distribution</h3>
+            <p style="font-size: 0.85rem; color: #ccc;">Strategic content placement across our high-traffic Telegram and X (Twitter) networks.</p>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>Marketing Management</h3>
+            <p style="font-size: 0.85rem; color: #ccc;">Professional ad management on X and Telegram to reach high-net-worth "Whales".</p>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <h2 class="section-title">Pricing Plans</h2>
+        
+        <p style="color: var(--neon); font-weight: 900; margin-bottom: 15px; font-size: 0.9rem;">SINGLE ADS</p>
+        <div class="pricing-box"><span>Telegram Promo (Group+Channels)</span><span class="price-val">$250</span></div>
+        <div class="pricing-box"><span>X (Twitter) Viral Post</span><span class="price-val">$300</span></div>
+        <div class="pricing-box"><span>Official Website Article</span><span class="price-val">$150</span></div>
+        <div class="pricing-box"><span>AMA Session (Live Q&A)</span><span class="price-val">$500</span></div>
+
+        <div class="monthly-card">
+            <div style="text-align: center; color: var(--neon); font-size: 0.6rem; font-weight: 900; letter-spacing: 2px;">MOST POPULAR</div>
+            <h3>Monthly Partnership</h3>
+            <ul class="feature-list">
+                <li><i class="fa-solid fa-circle-check"></i> 7 – 10 Telegram Posts</li>
+                <li><i class="fa-solid fa-circle-check"></i> 3 – 4 Tweets (X)</li>
+                <li><i class="fa-solid fa-circle-check"></i> 1 Featured Article</li>
+                <li><i class="fa-solid fa-circle-check"></i> 1 AMA Session</li>
+                <li><i class="fa-solid fa-circle-check"></i> KOLs Networking (MENA Region)</li>
+            </ul>
+            <div style="text-align: center; margin-top: 25px;">
+                <p style="font-size: 0.8rem; color: #777;">Monthly Retainer:</p>
+                <div style="font-size: 2.8rem; font-weight: 900; color: var(--gold);">$1300</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div style="text-align: center; padding: 30px; background: rgba(255,255,255,0.02); border: 1px dashed var(--gold); border-radius: 20px;">
+            <p style="color: #888; font-size: 0.8rem;">Official Management Username:</p>
+            <div style="font-size: 1.6rem; color: var(--gold); font-weight: 900; margin: 15px 0;">@nwr2l2mel369</div>
+            <a href="https://t.me/nwr2l2mel369" target="_blank" class="btn-contact">CONTACT US NOW <i class="fa-brands fa-telegram"></i></a>
+        </div>
+    </section>
+
+    <nav class="nav-bar">
+        <a href="#home" class="nav-link"><i class="fa-solid fa-house"></i>Home</a>
+        <a href="#services" class="nav-link"><i class="fa-solid fa-bolt"></i>Services</a>
+        <a href="#pricing" class="nav-link"><i class="fa-solid fa-gem"></i>Pricing</a>
+        <a href="#contact" class="nav-link"><i class="fa-solid fa-paper-plane"></i>Contact</a>
+    </nav>
+</div>
+
+</body>
+</html>
